@@ -1,0 +1,39 @@
+## Task 2 — AI Assistant (Point-Wise README)
+
+1. Overview
+Multi-agent AI system
+Uses different agents to process, analyze, and generate final answers
+Designed for general-purpose AI assistance
+
+2. Agents Used
+Collector Agent – gathers required info
+Analyst Agent – analyzes and interprets data
+Action Agent – formats and finalizes the answer
+Orchestrator – controls the workflow between all agents
+
+3. System Flow
+User input → Orchestrator
+Orchestrator → Collector Agent
+Collector output → Analyst Agent
+Analyst output → Action Agent
+Final formatted response → User
+
+4. How to Run
+Install required packages:
+pip install -r requirements.txt
+Start the Streamlit application:
+streamlit run main.py
+
+5. Example
+Input:
+"Explain about GPT-5 updates"
+Output:
+Clean summary + insights + risks + useful information
+
+6. Important Notes
+Set your OpenAI API Key
+You can add key in code:
+os.environ["OPENAI_API_KEY"] = "your_key"
+Or create .env file:
+OPENAI_API_KEY=your_key
+

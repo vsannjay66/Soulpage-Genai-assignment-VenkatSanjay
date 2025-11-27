@@ -1,0 +1,28 @@
+# Core Framework
+streamlit>=1.28.0
+python-dotenv>=1.0.0
+
+# LangChain (for agents/orchestration)
+langchain>=0.1.0
+langchain-openai>=0.0.5
+langchain-community>=0.0.20
+langchain-core>=0.1.0
+
+# OpenAI
+openai>=1.0.0
+
+# Financial Data
+yfinance>=0.2.0
+yahooquery>=2.3.0
+
+# Data Processing (required by yfinance/yahooquery)
+pandas>=2.0.0
+numpy>=1.24.0
+
+# HTTP Requests
+requests>=2.31.0
+
+# Optional but useful
+beautifulsoup4>=4.12.0  # For web scraping if needed
+plotly>=5.0.0  # For interactive charts
+matplotlib>=3.7.0  # For basic plotting
